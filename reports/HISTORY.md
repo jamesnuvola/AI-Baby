@@ -372,3 +372,11 @@
 - **fibonacci** — frozen budget 1000; mean test MAE 0; worst-seed MAE 0; next: Extend to more seeds and real-world datasets; synthetic results alone do not establish generalization.
 - **geometric** — frozen budget 1000; mean test MAE 0; worst-seed MAE 0; next: Extend to more seeds and real-world datasets; synthetic results alone do not establish generalization.
 - **cubic_diagnostic** — frozen budget 1000; mean test MAE 0; worst-seed MAE 0; next: Extend to more seeds and real-world datasets; synthetic results alone do not establish generalization.
+
+## Run 54-attempt-1 — 2026-12-04T06:17:55.959718+00:00
+
+- **linear** — frozen budget 1000; mean test MAE 0; worst-seed MAE 0; next: Extend to more seeds and real-world datasets; synthetic results alone do not establish generalization.
+- **quadratic** — frozen budget 1000; mean test MAE 0; worst-seed MAE 0; next: Extend to more seeds and real-world datasets; synthetic results alone do not establish generalization.
+- **fibonacci** — frozen budget 1000; mean test MAE 0; worst-seed MAE 0; next: Extend to more seeds and real-world datasets; synthetic results alone do not establish generalization.
+- **geometric** — frozen budget 1000; mean test MAE 0; worst-seed MAE 0; next: Extend to more seeds and real-world datasets; synthetic results alone do not establish generalization.
+- **cubic_diagnostic** — frozen budget 1000; mean test MAE 0; worst-seed MAE 0; next: Extend to more seeds and real-world datasets; synthetic results alone do not establish generalization.
