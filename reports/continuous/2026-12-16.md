@@ -1,6 +1,6 @@
 # Daily variable sweep — 2026-12-16
 
-Generated: 2026-12-16T00:26:52.618648+00:00
+Generated: 2026-12-16T15:26:39.121668+00:00
 
 **Status:** exploratory. No method is promoted automatically.
 
