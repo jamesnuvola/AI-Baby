@@ -1,6 +1,6 @@
-# Daily variable sweep — 2026-12-24
+# Daily variable sweep — 2026-12-25
 
-Generated: 2026-12-24T11:35:38.323075+00:00
+Generated: 2026-12-25T11:35:50.629772+00:00
 
 **Status:** exploratory. No method is promoted automatically.
 
@@ -14,35 +14,35 @@ Scored targets: 927; history starts 2021-05-13; first target 2022-01-03; latest 
 |---|---:|---:|---:|---:|---:|
 | anti_hot_window10 | 0.4164 | 0.4385 | 0.4263 | 0.0115 | 38.289 |
 | gap_neighbours5 | 0.4347 | 0.4385 | 0.4447 | 0.0236 | 15.714 |
+| daily_anti_hot_window126 | 0.4067 | 0.4385 | 0.3711 | 0.0264 | 16.516 |
 | position_decoder_neighbours20 | 0.4239 | 0.4333 | 0.4342 | 0.0289 | 14.353 |
 | gap_neighbours10 | 0.4153 | 0.4333 | 0.4211 | 0.0271 | 14.791 |
 | transition_overlap2_power3 | 0.3883 | 0.4205 | 0.3789 | 0.0245 | 15.755 |
-| daily_exponential_decay_tau55 | 0.4024 | 0.4179 | 0.3921 | 0.0239 | 14.708 |
 | global_frequency | 0.3948 | 0.4154 | 0.3816 | 0.0266 | 13.649 |
 | position_decoder_neighbours60 | 0.4153 | 0.4154 | 0.4237 | 0.0288 | 14.062 |
-| daily_position_decoder_neighbours58 | 0.4153 | 0.4154 | 0.4237 | 0.0288 | 14.122 |
-| daily_trajectory_window3_neighbours86 | 0.3894 | 0.4154 | 0.3737 | 0.0320 | 12.686 |
+| daily_exponential_decay_tau56 | 0.4035 | 0.4154 | 0.3921 | 0.0243 | 14.662 |
+| daily_position_decoder_neighbours59 | 0.4164 | 0.4154 | 0.4263 | 0.0288 | 14.068 |
 | exponential_decay_tau20 | 0.3981 | 0.4128 | 0.3658 | 0.0227 | 15.007 |
+| daily_trajectory_window4_neighbours89 | 0.3927 | 0.4128 | 0.4026 | 0.0318 | 12.667 |
 | position_decoder_neighbours120 | 0.4067 | 0.4103 | 0.4105 | 0.0284 | 13.967 |
+| daily_transition_overlap4_power9 | 0.3883 | 0.4077 | 0.3789 | 0.0257 | 13.811 |
 | exponential_decay_tau5 | 0.3959 | 0.4051 | 0.3816 | 0.0261 | 15.025 |
 | transition_overlap1_power3 | 0.3786 | 0.4051 | 0.3500 | 0.0205 | 14.921 |
 | transition_overlap2_power1 | 0.3873 | 0.4051 | 0.3605 | 0.0225 | 15.638 |
-| daily_anti_hot_window119 | 0.4035 | 0.4051 | 0.3842 | 0.0262 | 16.768 |
-| daily_gap_neighbours175 | 0.4002 | 0.4051 | 0.3921 | 0.0239 | 14.740 |
 | trajectory_window8_neighbours80 | 0.3991 | 0.4026 | 0.4211 | 0.0324 | 12.743 |
 | gap_neighbours40 | 0.4013 | 0.4026 | 0.3921 | 0.0227 | 14.980 |
 | trajectory_window3_neighbours40 | 0.3754 | 0.4000 | 0.3737 | 0.0302 | 12.866 |
 | random_uniform_seed0 | 0.4337 | 0.4000 | 0.4447 | 0.0266 | 14.967 |
 | transition_overlap2_power2 | 0.3808 | 0.4000 | 0.3684 | 0.0212 | 15.626 |
-| daily_recent_window275 | 0.3862 | 0.3974 | 0.3789 | 0.0236 | 14.939 |
+| daily_recent_window276 | 0.3883 | 0.3974 | 0.3842 | 0.0245 | 14.996 |
 | transition_overlap1_power1 | 0.3722 | 0.3949 | 0.3211 | 0.0252 | 14.326 |
 | transition_overlap1_power2 | 0.3765 | 0.3949 | 0.3342 | 0.0237 | 14.545 |
+| daily_gap_neighbours176 | 0.4024 | 0.3949 | 0.4053 | 0.0239 | 14.758 |
 | recent_frequency_window10 | 0.3937 | 0.3923 | 0.3737 | 0.0200 | 19.867 |
 | exponential_decay_tau40 | 0.3959 | 0.3923 | 0.3921 | 0.0239 | 14.697 |
 | transition_overlap3_power1 | 0.3873 | 0.3923 | 0.3789 | 0.0216 | 18.109 |
 | transition_overlap3_power2 | 0.3883 | 0.3923 | 0.3816 | 0.0218 | 18.106 |
 | transition_overlap3_power3 | 0.3883 | 0.3923 | 0.3816 | 0.0219 | 18.099 |
-| daily_transition_overlap3_power8 | 0.3883 | 0.3923 | 0.3816 | 0.0218 | 18.091 |
 | recent_frequency_window80 | 0.3894 | 0.3872 | 0.3711 | 0.0241 | 15.262 |
 | exponential_decay_tau10 | 0.3981 | 0.3872 | 0.3737 | 0.0236 | 14.942 |
 | gap_neighbours20 | 0.4067 | 0.3872 | 0.3947 | 0.0252 | 15.017 |
@@ -64,8 +64,7 @@ Scored targets: 1761; history starts 2021-09-23; first target 2022-01-01; latest
 | transition_overlap2_power3 | 0.6553 | 0.6594 | 0.6406 | 0.0560 | 6.907 |
 | random_uniform_seed0 | 0.6337 | 0.6539 | 0.6331 | 0.0562 | 6.848 |
 | transition_overlap2_power2 | 0.6468 | 0.6512 | 0.6331 | 0.0560 | 6.864 |
-| daily_recent_window275 | 0.6530 | 0.6512 | 0.6827 | 0.0555 | 6.800 |
-| daily_anti_hot_window119 | 0.6411 | 0.6457 | 0.6421 | 0.0547 | 7.226 |
+| daily_trajectory_window4_neighbours89 | 0.6292 | 0.6484 | 0.6195 | 0.0737 | 5.858 |
 | trajectory_window8_neighbours80 | 0.6303 | 0.6443 | 0.6301 | 0.0747 | 5.865 |
 | transition_overlap1_power3 | 0.6468 | 0.6443 | 0.6466 | 0.0559 | 6.894 |
 | position_decoder_neighbours120 | 0.6564 | 0.6430 | 0.6662 | 0.0713 | 6.093 |
@@ -74,22 +73,22 @@ Scored targets: 1761; history starts 2021-09-23; first target 2022-01-01; latest
 | transition_overlap3_power2 | 0.6354 | 0.6389 | 0.6346 | 0.0479 | 7.916 |
 | transition_overlap3_power3 | 0.6388 | 0.6375 | 0.6466 | 0.0493 | 7.857 |
 | transition_overlap2_power1 | 0.6332 | 0.6361 | 0.6195 | 0.0555 | 6.938 |
-| daily_trajectory_window3_neighbours86 | 0.6349 | 0.6361 | 0.6241 | 0.0733 | 5.798 |
+| daily_recent_window276 | 0.6394 | 0.6361 | 0.6632 | 0.0530 | 6.829 |
+| daily_anti_hot_window126 | 0.6377 | 0.6361 | 0.6421 | 0.0542 | 7.094 |
 | trajectory_window5_neighbours60 | 0.6235 | 0.6347 | 0.6075 | 0.0711 | 5.913 |
 | anti_hot_window20 | 0.6207 | 0.6347 | 0.6105 | 0.0484 | 8.291 |
 | gap_neighbours40 | 0.6377 | 0.6306 | 0.6617 | 0.0542 | 6.886 |
-| daily_transition_overlap3_power8 | 0.6263 | 0.6306 | 0.6211 | 0.0480 | 7.819 |
 | position_decoder_neighbours60 | 0.6468 | 0.6252 | 0.6586 | 0.0693 | 6.217 |
 | anti_hot_window40 | 0.6258 | 0.6252 | 0.6105 | 0.0482 | 7.628 |
-| daily_position_decoder_neighbours58 | 0.6451 | 0.6252 | 0.6571 | 0.0691 | 6.219 |
+| daily_position_decoder_neighbours59 | 0.6468 | 0.6252 | 0.6602 | 0.0689 | 6.221 |
 | transition_overlap1_power2 | 0.6383 | 0.6224 | 0.6406 | 0.0541 | 6.889 |
 | trajectory_window3_neighbours40 | 0.6303 | 0.6183 | 0.6316 | 0.0689 | 5.869 |
 | anti_hot_window10 | 0.6195 | 0.6183 | 0.6301 | 0.0368 | 10.905 |
 | gap_neighbours10 | 0.6474 | 0.6129 | 0.6812 | 0.0580 | 6.876 |
 | recent_frequency_window80 | 0.6326 | 0.6088 | 0.6842 | 0.0546 | 7.163 |
+| daily_gap_neighbours176 | 0.6343 | 0.6088 | 0.6677 | 0.0562 | 6.904 |
 | transition_overlap1_power1 | 0.6337 | 0.6074 | 0.6677 | 0.0587 | 6.970 |
-| daily_gap_neighbours175 | 0.6343 | 0.6060 | 0.6662 | 0.0552 | 6.952 |
-| daily_exponential_decay_tau55 | 0.6252 | 0.6019 | 0.6647 | 0.0513 | 6.978 |
+| daily_exponential_decay_tau56 | 0.6286 | 0.6033 | 0.6707 | 0.0522 | 6.965 |
 | gap_neighbours20 | 0.6337 | 0.5923 | 0.6662 | 0.0572 | 6.929 |
 | recent_frequency_window10 | 0.5928 | 0.5910 | 0.6015 | 0.0445 | 7.722 |
 | recent_frequency_window20 | 0.6053 | 0.5896 | 0.6301 | 0.0500 | 7.385 |
@@ -99,4 +98,5 @@ Scored targets: 1761; history starts 2021-09-23; first target 2022-01-01; latest
 | exponential_decay_tau5 | 0.5928 | 0.5691 | 0.6015 | 0.0493 | 7.093 |
 | global_frequency | 0.6144 | 0.5677 | 0.6632 | 0.0587 | 6.758 |
 | exponential_decay_tau20 | 0.6031 | 0.5636 | 0.6481 | 0.0507 | 7.053 |
+| daily_transition_overlap4_power9 | 0.6019 | 0.5622 | 0.6421 | 0.0575 | 6.855 |
 
